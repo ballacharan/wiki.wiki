@@ -29,5 +29,5 @@ readConfig = {
     "spark.cosmos.read.partitioning.strategy": "Restrictive",
     "spark.cosmos.read.inferSchema.includeSystemProperties": True
 }
-```
 df = spark.read.format("cosmos.oltp").options(**readConfig).load()
+```
