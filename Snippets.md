@@ -15,6 +15,7 @@ readConfig = {
 
 df = spark.read.format("cosmos.oltp").options(**readConfig).load()
 ```
+
 ## Chande data feed
 ```python
 readConfig = {
@@ -28,4 +29,4 @@ readConfig = {
     "spark.cosmos.read.partitioning.strategy": "Restrictive",
     "spark.cosmos.read.inferSchema.includeSystemProperties": True
 }
-```python
+```
