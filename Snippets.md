@@ -1,4 +1,6 @@
-# CosmosDB Connection
+# CosmosDB
+
+## Base Connection
 ```python
 readConfig = {
     "spark.cosmos.accountEndpoint": accountEndpoint,
@@ -13,3 +15,4 @@ readConfig = {
 
 df = spark.read.format("cosmos.oltp").options(**readConfig).load()
 ```
+## Chande data feed
