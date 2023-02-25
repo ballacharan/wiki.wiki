@@ -16,7 +16,7 @@ readConfig = {
 df = spark.read.format("cosmos.oltp").options(**readConfig).load()
 ```
 
-## Chande data feed
+## Change data feed
 ```python
 readConfig = {
     "spark.cosmos.accountEndpoint": accountEndpoint,
