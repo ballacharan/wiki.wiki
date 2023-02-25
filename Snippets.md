@@ -1,4 +1,4 @@
-# snippets
+# CosmosDB Connection
 ```python
 readConfig = {
     "spark.cosmos.accountEndpoint": accountEndpoint,
